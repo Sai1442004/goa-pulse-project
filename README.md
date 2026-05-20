@@ -1,3 +1,8 @@
+<img width="1908" height="972" alt="image" src="https://github.com/user-attachments/assets/7d2551f9-f2ef-4a64-92a7-2eac75d898f9" />
+
+
+
+
 ````md
 # Goa Pulse AI
 
